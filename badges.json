@@ -35,6 +35,57 @@
       "role": "DEVELOPER",
       "text": "{name} — разработчик MoltenGram",
       "number": 1
+    },
+    {
+      "id": 8673163423,
+      "type": "USER",
+      "role": "DEVELOPER",
+      "text": "{name} — разработчик MoltenGram",
+      "number": 2
+    },
+    {
+      "id": 3901438388,
+      "type": "CHANNEL",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный канал MoltenGram"
+    },
+    {
+      "id": 3874815541,
+      "type": "CHANNEL",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный чат MoltenGram"
+    },
+    {
+      "id": 5774929090,
+      "type": "CHANNEL",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный канал AltSquad"
+    },
+    {
+      "id": 8877945448,
+      "type": "USER",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный бот техподдержки MoltenGram"
+    },
+    {
+      "id": 8688424653,
+      "type": "USER",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный бот облачного хранилища MoltenGram"
+    },
+    {
+      "id": 5923660205,
+      "type": "USER",
+      "role": "SUPPORTER",
+      "text": "{name} поддерживает MoltenGram",
+      "number": 1
+    },
+    {
+      "id": 8639261352,
+      "type": "USER",
+      "role": "SUPPORTER",
+      "text": "{name} поддерживает MoltenGram",
+      "number": 2
     }
   ]
 }
