@@ -62,6 +62,12 @@
       "text": "{name} — официальный канал AltSquad"
     },
     {
+      "id": 6003359302,
+      "type": "CHANNEL",
+      "role": "OFFICIAL",
+      "text": "{name} — официальный канал CI сборок MoltenGram"
+    },
+    {
       "id": 8877945448,
       "type": "USER",
       "role": "OFFICIAL",
@@ -86,6 +92,13 @@
       "role": "SUPPORTER",
       "text": "{name} поддерживает MoltenGram",
       "number": 2
+    },
+    {
+      "id": 8454452699,
+      "type": "USER",
+      "role": "SUPPORTER",
+      "text": "{name} поддерживает MoltenGram",
+      "number": 3
     }
   ]
 }
