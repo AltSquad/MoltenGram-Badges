@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pack": "MoltenGram",
+  "packUrl": "https://t.me/addemoji/MoltenGram",
+  "roles": {
+    "VERIFIED": {
+      "packIndex": 0,
+      "title": "Подтверждённый аккаунт MoltenGram"
+    },
+    "OFFICIAL": {
+      "packIndex": 1,
+      "title": "Официальный ресурс MoltenGram"
+    },
+    "DEVELOPER": {
+      "packIndex": 2,
+      "title": "Разработчик MoltenGram"
+    },
+    "DESIGNER": {
+      "packIndex": 3,
+      "title": "Дизайнер MoltenGram"
+    },
+    "PLUGIN_DEV": {
+      "packIndex": 4,
+      "title": "Разработчик плагинов MoltenGram"
+    },
+    "SUPPORTER": {
+      "packIndex": 5,
+      "title": "Поддерживает MoltenGram"
+    }
+  },
+  "profiles": [
+    {
+      "id": 8451302032,
+      "type": "USER",
+      "role": "DEVELOPER",
+      "text": "{name} — разработчик MoltenGram",
+      "number": 1
+    }
+  ]
+}
