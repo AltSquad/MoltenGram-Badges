@@ -109,6 +109,12 @@
       "packIndex": 0,
       "text": "{name} поддерживает MoltenGram",
       "number": 4
+    },
+    {
+      "id": 4405060936,
+      "type": "CHANNEL",
+      "role": "VERIFIED",
+      "text": "{name} — официальный канал lotustok"
     }
   ]
 }
