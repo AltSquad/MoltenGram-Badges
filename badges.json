@@ -99,6 +99,15 @@
       "role": "SUPPORTER",
       "text": "{name} поддерживает MoltenGram",
       "number": 3
+    },
+    {
+      "id": 7386535306,
+      "type": "USER",
+      "role": "SUPPORTER",
+      "pack": "MoltenGramOther",
+      "packIndex": 0,
+      "text": "{name} поддерживает MoltenGram",
+      "number": 4
     }
   ]
 }
