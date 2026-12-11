@@ -111,6 +111,13 @@
       "number": 4
     },
     {
+      "id": 8354550825,
+      "type": "USER",
+      "role": "SUPPORTER",
+      "text": "{name} поддерживает MoltenGram",
+      "number": 5
+    },
+    {
       "id": 4405060936,
       "type": "CHANNEL",
       "role": "VERIFIED",
