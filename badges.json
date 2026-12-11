@@ -33,15 +33,13 @@
       "id": 8451302032,
       "type": "USER",
       "role": "DEVELOPER",
-      "text": "{name} — разработчик MoltenGram",
-      "number": 1
+      "text": "{name} — разработчик MoltenGram"
     },
     {
       "id": 8673163423,
       "type": "USER",
       "role": "DEVELOPER",
-      "text": "{name} — разработчик MoltenGram",
-      "number": 2
+      "text": "{name} — разработчик MoltenGram"
     },
     {
       "id": 3901438388,
