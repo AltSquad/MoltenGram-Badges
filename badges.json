@@ -112,6 +112,8 @@
       "id": 8354550825,
       "type": "USER",
       "role": "SUPPORTER",
+      "pack": "sharkybadge",
+      "packIndex": 0,
       "text": "{name} поддерживает MoltenGram",
       "number": 5
     },
