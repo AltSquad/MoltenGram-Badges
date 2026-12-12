@@ -123,15 +123,6 @@
       "role": "SUPPORTER",
       "text": "{name} поддерживает MoltenGram",
       "number": 6
-    },
-    {
-      "id": 4405060936,
-      "type": "CHANNEL",
-      "role": "VERIFIED",
-      "documentId": 5816547116595552000,
-      "pack": "MoltenGramOther",
-      "packIndex": 0,
-      "text": "{name} — официальный канал lotustok"
     }
   ]
 }
