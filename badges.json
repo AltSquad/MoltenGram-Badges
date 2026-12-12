@@ -99,16 +99,6 @@
       "number": 3
     },
     {
-      "id": 7386535306,
-      "type": "USER",
-      "role": "SUPPORTER",
-      "documentId": 5816547116595552000,
-      "pack": "MoltenGramOther",
-      "packIndex": 0,
-      "text": "{name} поддерживает MoltenGram",
-      "number": 4
-    },
-    {
       "id": 8354550825,
       "type": "USER",
       "role": "SUPPORTER",
