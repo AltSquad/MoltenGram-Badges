@@ -78,13 +78,6 @@
       "text": "{name} — официальный бот облачного хранилища MoltenGram"
     },
     {
-      "id": 5923660205,
-      "type": "USER",
-      "role": "SUPPORTER",
-      "text": "{name} поддерживает MoltenGram",
-      "number": 1
-    },
-    {
       "id": 8639261352,
       "type": "USER",
       "role": "SUPPORTER",
