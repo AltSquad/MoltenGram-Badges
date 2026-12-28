@@ -111,9 +111,10 @@
       "id": 7676376891,
       "type": "USER",
       "role": "SUPPORTER",
-      "documentId": 5850237475720532000,
+      "pack": "DMJLinuxDistro",
+      "packIndex": 0,
       "text": "{name} сколько букв можно?",
-      "number": 7
+      "number": 9
     },
     {
       "id": 9199175142,
